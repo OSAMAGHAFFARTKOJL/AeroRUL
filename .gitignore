@@ -1,0 +1,49 @@
+# ---- Dataset (download C-MAPSS FD001 into data/cmapss/) ----
+data/cmapss/
+*.zip
+*.tar
+*.tar.gz
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- LaTeX: push only the compiled report PDF, not the sources ----
+*.tex
+*.sty
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# ---- Figures: keep only PNG (drop generated PDFs and the TikZ sources) ----
+figures/*.pdf
+figures/tikz/
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
